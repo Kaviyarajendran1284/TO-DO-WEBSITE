@@ -1,0 +1,195 @@
+body {
+  background: linear-gradient(135deg, #ffd5ec 0%, #b8e1ff 100%);
+  font-family: 'Poppins', sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  color: #333; /* default text */
+}
+
+/* Container with slight transparency */
+.container {
+  background-color: rgba(255, 255, 255, 0.95);
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0px 8px 25px rgba(0, 0, 0, 0.2);
+  text-align: center;
+  width: 440px;
+  max-width: 95%;
+}
+
+/* Title and quote */
+.title {
+  color:#a613d3; /* attractive pink-red for contrast */
+  font-size: 28px;
+  margin-bottom: 10px;
+  text-shadow: 1px 1px 2px #aaa;
+}
+
+h2 {
+  color: #de5cd5; /* deep blue for quote */
+  font-size: 18px;
+  margin-bottom: 20px;
+  font-weight: 500;
+  text-shadow: 1px 1px 2px #bbb;
+}
+@keyframes float {
+  0% { transform: translateY(0px); opacity: 1; }
+  50% { transform: translateY(-20px); opacity: 0.7; }
+  100% { transform: translateY(0px); opacity: 1; }
+}
+
+.floating-emoji {
+  display: inline-block;
+  animation: float 4s ease-in-out infinite;
+}
+#taskList li:hover {
+  box-shadow: 0 0 15px #b497bd; /* soft lavender glow */
+  transform: scale(1.03);
+  transition: 0.3s;
+}
+
+
+
+/* Input section */
+.input-section {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+select, input[type="text"] {
+  padding: 8px;
+  border: 2px solid #1e3a8a; /* deep blue border for contrast */
+  border-radius: 10px;
+  outline: none;
+  font-size: 15px;
+  color: #333;
+  background-color: #fff;
+}
+
+input::placeholder {
+  color: #555; /* readable placeholder */
+}
+
+/* Buttons styling */
+button {
+  background-color: #1e3a8a; /* deep blue buttons */
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background-color: #12275e; /* darker blue on hover */
+  transform: scale(1.05);
+}
+
+/* Task list */
+#taskList {
+  list-style: none;
+  padding: 0;
+  margin-top: 15px;
+}
+
+/* Individual task items */
+#taskList li {
+  border: 1px solid #1e3a8a;
+  padding: 10px;
+  border-radius: 8px;
+  margin-bottom: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: #333;
+  transition: 0.3s;
+  flex-wrap: wrap;
+}
+/* Pulse effect for tasks due soon */
+.task-due {
+  animation: pulse 1s infinite;
+  border-color: #FFD700; /* gold highlight */
+}
+
+/* Overdue tasks → fully red */
+.overdue {
+  background-color: #FF4C4C; /* bright red */
+  color: white;              /* contrast text */
+  border-color: #FF0000;
+}
+
+/* Pulse animation */
+@keyframes pulse {
+  0% { box-shadow: 0 0 5px #FFD700; }
+  50% { box-shadow: 0 0 15px #FFD700; }
+  100% { box-shadow: 0 0 5px #FFD700; }
+}
+
+
+
+/* Pending task = red background */
+#taskList li.pending {
+  background-color:#e8c3f4; /* soft red */
+  border-color: #d679f5;
+  color: #800000; /* dark red text for contrast */
+}
+
+/* Completed task = green background */
+#taskList li.completed {
+  background-color: #d9fdd3; /* soft green */
+  border-color: #80e17c;
+  color: #2e7d32; /* dark green text for contrast */
+}
+
+/* Buttons inside each task */
+.task-buttons {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+/* Done button */
+.done-btn {
+  background-color: #af1ae1; /* bright red */
+  color: white;
+  border: none;
+  padding: 5px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.done-btn:hover {
+  background-color: #DA70D6;
+}
+
+/* Delete button */
+.delete-btn {
+  background-color: #888; /* gray for contrast */
+  color: white;
+  border: none;
+  padding: 5px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.delete-btn:hover {
+  background-color:crimson;
+}
+
+/* Completed label */
+.completed-label {
+  background-color: #4caf50; /* green */
+  color: white;
+  padding: 5px 10px;
+  border-radius: 6px;
+  font-size: 13px;
+}
